@@ -1,0 +1,15 @@
+.env
+.env.hub
+node_modules/
+dist/
+app/.env*
+!app/.env.example
+app/app.local.json
+app/node_modules/
+app/dist/
+app/public/evenapp.config.json
+.claude-codex-collab/
+.claude/scheduled_tasks.lock
+.DS_Store
+npm-debug.log*
+*.ehpk

@@ -1,0 +1,10 @@
+{
+  "relayUrl": "http://127.0.0.1:8788",
+  "sharedSecret": "",
+  "sessionKey": "evenapp:glasses:main",
+  "fixedPrompt": "こんばんは。Even G2 からの接続テストです。短く返答してください。",
+  "ttsEnabled": true,
+  "realtimeEnabled": true,
+  "publicRepoUrl": "https://github.com/MaururuTakumi/openclaw-hud-relay",
+  "publicHubUrl": "wss://hub.example.com/hub"
+}

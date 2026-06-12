@@ -1,0 +1,22 @@
+{
+  "name": "evenapp",
+  "version": "0.0.1",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "pair": "npm run build && node dist/src/pair.js",
+    "start": "node dist/src/server.js",
+    "start:hub": "node dist/src/hub-server.js",
+    "dev:hub": "npm run build && sh scripts/dev-hub.sh",
+    "test": "npm run build && node --test \"dist/**/*.test.js\""
+  },
+  "devDependencies": {
+    "@types/node": "^25.0.0",
+    "@types/ws": "^8.18.1",
+    "typescript": "^5.9.0"
+  },
+  "dependencies": {
+    "ws": "^8.21.0"
+  }
+}

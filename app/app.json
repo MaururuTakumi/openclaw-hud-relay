@@ -1,0 +1,26 @@
+{
+  "package_id": "com.takumi.openclawhud",
+  "edition": "202601",
+  "name": "OpenClaw HUD",
+  "version": "0.3.0",
+  "min_app_version": "2.0.0",
+  "min_sdk_version": "0.0.10",
+  "entrypoint": "index.html",
+  "permissions": [
+    {
+      "name": "g2-microphone",
+      "desc": "Uses the G2 microphone only while tap recording is active, then stops it before sending audio to the relay."
+    },
+    {
+      "name": "network",
+      "desc": "Connects to the public relay hub for end-to-end encrypted app-to-relay transport.",
+      "whitelist": [
+        "wss://hub.example.com"
+      ]
+    }
+  ],
+  "supported_languages": [
+    "en",
+    "ja"
+  ]
+}

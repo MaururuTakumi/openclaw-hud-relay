@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="OpenClaw HUD">
+  <rect width="512" height="512" rx="96" fill="#eeeeee"/>
+  <circle cx="256" cy="256" r="196" fill="#d4d4d4"/>
+  <circle cx="256" cy="256" r="142" fill="#f8f8f8"/>
+  <path fill="#151515" d="M117 258c0-77 62-139 139-139s139 62 139 139v36c0 20-16 36-36 36h-26c-11 0-20-9-20-20v-76c0-11 9-20 20-20h18c-18-37-54-62-95-62s-77 25-95 62h18c11 0 20 9 20 20v76c0 11-9 20-20 20h-26c-20 0-36-16-36-36v-36z"/>
+  <rect x="209" y="351" width="94" height="34" rx="17" fill="#151515"/>
+  <path fill="#6b6b6b" d="M222 250h68c13 0 23 10 23 23s-10 23-23 23h-68c-13 0-23-10-23-23s10-23 23-23z"/>
+</svg>
